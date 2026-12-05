@@ -1,3 +1,0 @@
-savings:100.0
-checking:500.0
-money market:0.0
